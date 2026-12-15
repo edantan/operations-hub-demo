@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSIS Operations Hub | Workflow & staff rights</title>
+<style>
+:root{color-scheme:light;--ink:#142842;--muted:#40546d;--line:#cbd9e9;--page:#f3f7fc;--blue:#1646ac;--purple:#6235a4;--teal:#08695b}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:15px/1.55 system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:32px 22px 62px}a{color:var(--blue)}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(30px,5vw,48px);line-height:1.12}h2{font-size:24px}h3{font-size:17px}.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.13em}.muted{color:var(--muted)}.note{border-left:4px solid var(--teal);background:#e9f7f3;padding:12px 16px;border-radius:6px}.tabs,.actions{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.box{background:white;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px;padding:0;list-style:none}.grid li{margin:0}.grid .box{margin:0}.chip{display:inline-block;color:var(--purple);font-weight:750;font-size:12px;margin-bottom:5px}.actions{margin-bottom:8px}
+button,select{font:inherit;border:1px solid #8fa4bc;border-radius:8px;padding:8px 12px;background:white;color:var(--ink)}button{cursor:pointer;font-weight:650}button[aria-pressed="true"],.primary{background:var(--blue);color:white;border-color:var(--blue)}button:disabled{cursor:not-allowed;opacity:.55}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #076c75;outline-offset:3px}label{font-weight:650;display:block}.scroll{overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{background:#e8f0fb}.profile{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));margin-top:12px}dt{font-weight:700}dd{margin:0}.row{display:flex;gap:14px;flex-wrap:wrap;align-items:end}.row>div{flex:1 1 230px}.row select{width:100%;margin-top:4px}section[hidden]{display:none}footer{margin-top:30px;color:var(--muted);font-size:13px}
+@media(max-width:520px){main{padding:20px 14px 42px}th,td{min-width:150px}}
+</style></head><body><main>
+<a href="./">← Operations Hub</a>
+<p class="eyebrow" style="margin-top:18px">CSIS STUDENTS & EXAMINATIONS · WORKFLOW V4</p>
+<h1>CRM, LMS and examination workflow</h1>
+<p class="muted">A Council walkthrough of the student journey, staff rights and launch requirements.</p>
+<p class="note"><strong>Demo only.</strong> The interactive preview uses fixed fictional examples, resets when reloaded and does not change student records in the Operations Hub. Staff rights here illustrate the design; production needs server-enforced access.</p>
+<nav class="tabs" aria-label="Workflow views"><button type="button" data-view="journey" aria-pressed="true">Process map</button><button type="button" data-view="rights" aria-pressed="false">Staff rights</button><button type="button" data-view="profile" aria-pressed="false">Profile change demo</button><button type="button" data-view="launch" aria-pressed="false">Launch checklist</button></nav>
+
+<section id="journey">
+<h2>Process map</h2>
+<ol class="grid">
+<li class="box"><span class="chip">01 · CRM / ADMISSIONS</span><h3>Apply and assess</h3><p>Log the enquiry, review documents and approve eligibility and exemptions.</p></li>
+<li class="box"><span class="chip">02 · CRM / STUDENT RECORD</span><h3>Activate or link student</h3><p>Assign a Student No. for new students. Match existing students to their approved record.</p></li>
+<li class="box"><span class="chip">03 · EXAM WORKSPACE</span><h3>Register and sit</h3><p>Check eligibility and fees, reconcile payment, issue the docket and reconcile the EXAMENA roster and sitting.</p></li>
+<li class="box"><span class="chip">04 · EXAMS → CRM</span><h3>Release and track progress</h3><p>Use independent approval before results release. Reassess outstanding modules next diet or begin graduateship after programme completion.</p></li>
+</ol>
+<div class="box"><h3>Parallel path: internal learning support</h3><p>CSIS manages IRC and revision enrolment, materials and attendance. STAX completion is separate from exam grades. ACM remains external: record external attendance separately only if approved data is shared; otherwise show <strong>Not available</strong>, not <strong>Absent</strong>.</p></div>
+<div class="box"><h3>Exam exceptions</h3><p>Distinguish first attempts, eligible resits and approved carry-forwards. A confirmed no-fee CCA carry-forward is not a paid resit; a void sitting does not count as an attempt.</p><p class="muted">These are workflow requirements. This walkthrough does not replace the original demo’s exam calculations.</p></div>
+</section>
+
+<section id="rights" hidden>
+<h2>Assignable staff rights</h2><p>Limit grants by work area, programme and diet. Grant exports, sensitive-field access and results release separately.</p>
+<div class="box scroll"><table><thead><tr><th scope="col">Tier</th><th scope="col">Can do</th><th scope="col">Restrictions</th></tr></thead><tbody>
+<tr><th scope="row">T1 · Viewer</th><td>View assigned records.</td><td>No changes, approvals or exports without a separate grant.</td></tr>
+<tr><th scope="row">T2 · Editor</th><td>Create and edit drafts; submit for review.</td><td>No direct changes to confirmed or released records.</td></tr>
+<tr><th scope="row">T3 · Amendment requester</th><td>Propose a correction with a reason and evidence.</td><td>The approved record stays locked; no self-approval.</td></tr>
+<tr><th scope="row">T4 · Approver</th><td>Approve, return or reject records in scope. Release requires its own grant.</td><td>A different authorised officer must check staff-prepared amendments.</td></tr>
+<tr><th scope="row">T5 · Access administrator</th><td>Assign, revoke and review scoped rights.</td><td>No automatic authority to approve finance, exams or profile records.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="profile" hidden>
+<h2>Try a profile change</h2><p>Simulate submission, return with a reason, correction and independent approval. No uploads or real student details.</p>
+<div class="box">
+<div class="row">
+<div><label for="scenario">Fictional example</label><select id="scenario"><option value="address">Address change</option><option value="employment">Employment change</option><option value="residency">Residency status</option><option value="name">Legal name with sample deed poll</option></select></div>
+<div><label for="actor">View as</label><select id="actor"><option value="student">Student</option><option value="editor">Profile officer (T3)</option><option value="approver">Assigned approver (T4)</option><option value="viewer">Viewer (T1)</option></select></div>
+</div>
+<dl class="profile">
+<div><dt>Approved value</dt><dd id="approved"></dd></div><div><dt>Proposed value</dt><dd id="proposed"></dd></div>
+<div><dt>Request status</dt><dd id="state" role="status"></dd></div><div><dt>NRIC/FIN</dt><dd>•••• (read-only)</dd></div>
+</dl>
+<p id="reason" class="note" hidden></p>
+<div class="actions"><button id="submitChange" class="primary" type="button">Submit request</button><button id="prepare" class="primary" type="button">Verify sample deed poll and prepare</button><button id="approve" class="primary" type="button">Approve and apply</button><button id="returnChange" type="button">Return with reason</button><button id="reject" type="button">Reject with reason</button><button id="reset" type="button">Reset example</button></div>
+<p id="hint" class="muted"></p>
+</div>
+</section>
+
+<section id="launch" hidden><h2>Launch checklist</h2>
+<ul class="grid">
+<li class="box"><h3>CRM essentials</h3><p>Duplicate review; case owners and due dates; confirmation and reminder history; payment reconciliation; graduateship handoff.</p></li>
+<li class="box"><h3>LMS essentials</h3><p>Internal session enrolment; module-level access; versioned materials; attendance and STAX completion.</p></li>
+<li class="box"><h3>Exam operations</h3><p>Diet rules, roster and docket checks, separate entry types, controlled results release, attempt and pass-rate reports.</p></li>
+<li class="box"><h3>Production readiness</h3><p>Enforce rights on the server, restrict evidence and exports, test migration and restore, and pilot one exam diet. Reuse standard CRM and LMS functions where they fit.</p></li>
+</ul></section>
+<footer>Proposed workflow · No production authentication, live integration or real student data is enabled on this page.</footer>
+</main>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const examples = {
+ address:{old:"10 Example Lane #02-01, Singapore 000001",draft:"20 Demo Avenue, Singapore",complete:"20 Demo Avenue #04-12, Singapore 000002",reason:"Please add the unit number and postal code."},
+ employment:{old:"Example Services · Executive",draft:"New employer not specified",complete:"Demo Services · Operations Executive",reason:"Please enter your employer or select Not currently employed."},
+ residency:{old:"Work pass · Demo record",draft:"Permanent Resident (PR) · effective date missing",complete:"Permanent Resident (PR) · effective 1 December 2026",reason:"Please provide the effective date and supporting information."},
+ name:{old:"Alex Demo",draft:"Alex Sample · sample deed poll attached",complete:"Alex Sample",reason:"Please verify the sample deed poll before the name amendment."}
+};
+const status={draft:"Draft",pending:"Pending review",ready:"Pending independent approval",returned:"Returned for correction",rejected:"Rejected",approved:"Approved"};
+let cases={};
+function resetCase(key){const x=examples[key];cases[key]={value:x.old,proposed:x.draft,status:"draft",complete:key==="name",reason:""};}
+Object.keys(examples).forEach(resetCase);
+const context=()=>{const key=el("scenario").value;return [key,examples[key],cases[key],el("actor").value];};
+function draw(){
+ const [key,x,c,actor]=context();
+ const reviewing=(c.status==="pending"||c.status==="ready")&&actor==="approver";
+ el("approved").textContent=c.value;
+ el("proposed").textContent=c.proposed;
+ el("state").textContent=status[c.status];
+ el("reason").hidden=!c.reason;
+ el("reason").textContent=c.reason;
+ el("submitChange").hidden=actor!=="student"||!["draft","returned","rejected"].includes(c.status);
+ el("submitChange").textContent=c.status==="draft"?"Submit request":"Correct and resubmit";
+ el("prepare").hidden=!(actor==="editor"&&key==="name"&&c.status==="pending");
+ el("approve").hidden=!reviewing;
+ el("approve").disabled=!c.complete||(key==="name"&&c.status!=="ready");
+ el("returnChange").hidden=!reviewing;
+ el("reject").hidden=!reviewing;
+ el("hint").textContent=actor==="viewer"?"View-only access cannot change this request.":reviewing&&el("approve").disabled?"Approval is unavailable until the missing information or identity review is complete.":"The approved profile stays unchanged until the assigned approver applies a valid request.";
+}
+el("scenario").addEventListener("change",draw);
+el("actor").addEventListener("change",draw);
+el("reset").addEventListener("click",()=>{resetCase(el("scenario").value);draw();});
+el("submitChange").addEventListener("click",()=>{
+ const [key,x,c,actor]=context(); if(actor!=="student"||!["draft","returned","rejected"].includes(c.status))return;
+ if(c.status!=="draft"){c.proposed=x.complete;c.complete=true;} c.status="pending";c.reason="";draw();
+});
+el("prepare").addEventListener("click",()=>{
+ const [key,x,c,actor]=context();if(actor!=="editor"||key!=="name"||c.status!=="pending")return;
+ c.status="ready";draw();
+});
+function decision(next){
+ const [key,x,c,actor]=context();if(actor!=="approver"||!["pending","ready"].includes(c.status))return;
+ if(next==="approved"){
+  if(!c.complete||(key==="name"&&c.status!=="ready"))return;
+  c.value=x.complete;c.reason="";
+ } else {c.reason=next==="returned"?x.reason:"This sample request could not be accepted as submitted. "+x.reason;}
+ c.status=next;draw();
+}
+el("approve").addEventListener("click",()=>decision("approved"));
+el("returnChange").addEventListener("click",()=>decision("returned"));
+el("reject").addEventListener("click",()=>decision("rejected"));
+document.querySelectorAll("[data-view]").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll("[data-view]").forEach(b=>{const on=b===button;b.setAttribute("aria-pressed",String(on));el(b.dataset.view).hidden=!on;});
+}));
+draw();
+</script></body></html>
